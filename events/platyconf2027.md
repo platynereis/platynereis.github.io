@@ -13,7 +13,7 @@ Neurobiology (neuroanatomy, neurodevelopment, circuit mechanisms, behavior).
 Evolution (trait evol., morphology).
 Ecology (settlement, population genomics, phylogeny).
 
-We will have invited speakers per session (to be announced). We encourage all others to apply for oral presentations by submitting a title and a 2 sentence summary of your work. Please use the following registration Link .
+We will have invited speakers per session (to be announced). We encourage all others to apply for oral presentations by submitting a title and a 2 sentence summary of your work. Please use the following registration [link](https://docs.google.com/forms/d/e/1FAIpQLScUTl0AB_2wxpO4dhoVD5CV1BrAYGqT7sp3HcUZnpMuHpynvA/viewform).
 
 Please feel free to forward this email to your lab members and colleagues, who work on Platynereis and other annelids.
 
