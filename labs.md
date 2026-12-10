@@ -1,9 +1,10 @@
 ---
 layout: page
-title: Labs
+title: Labs and people
 permalink: /labs/
 ---
 
+# Labs
 
 ### [Arendt lab](https://www.embl.org/groups/arendt/), *EMBL Heidelberg (Germany)*
 Origin and evolution of the nervous system and the entire animal body in *Plathynereis dumerilii* and other marine animals.
@@ -25,14 +26,8 @@ Diversity of the animal body plans, studying the evolution of genome organizatio
 
 <br>
 
-### [Hardege lab](https://www.chemecolhull.com/jorghardege/), *University of Hull (United Kingdom)*
-Adaptation and plasticity in animal sensory systems.
-
-<br>
-
 ### [Helm lab](https://www.uni-goettingen.de/de/dr.+conrad+helm/577461.html), *Georg-August University Göttingen (Germany)*
 Evolution and development of invertebrate organs and cell types.
-
 
 <br>
 
@@ -92,3 +87,15 @@ Our research has three main areas of investigation:
 - identification of environmental cues for larval settlement and metamorphosis 
 - morphology and physiology of larval sensory systems  
 - molecular signaling pathways for metamorphosis 
+
+<br>
+
+# People
+
+### [Mette Handberg-Thorsager](https://www.uni-goettingen.de/en/people/621729.html)
+How does a complex organism develop from a single cell? Mette Handberg-Thorsager studies the embryo of the ragworm *Platynereis dumerilii* to understand the interplay between molecular and cellular-physical mechanisms acting during spiralian development.
+
+<br>
+
+### [Jörg Hardege](https://orcid.org/0000-0002-7815-3969), *University of Hull (United Kingdom)*
+Adaptation and plasticity in animal sensory systems.

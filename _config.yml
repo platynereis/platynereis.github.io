@@ -43,7 +43,6 @@ defaults:
 header_pages:
   - index.markdown
   - labs.md
-  - people.md
   - resources.md
   - literature.md
   - events.md
