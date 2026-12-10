@@ -7,16 +7,16 @@ permalink: /resources/techniques/
 
 | Lifecycle and Ecology | References |
 | ----------- | -------------- |
-| Platynereis acquaculture | [Kuehn et al. 2019](https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0226156), [Fischer (ed.) 2013](https://www.amazon.co.uk/Helgoland-Manual-Animal-Development-Invertebrates/dp/3899371615) |
-| Ecology and Distribution | [Veedin Rajan et al. 2021](https://www.nature.com/articles/s41559-020-01356-1), [Wäge et al. 2017](https://link.springer.com/article/10.1007/s00227-017-3222-x), [Popa et al. 2013](https://onlinelibrary.wiley.com/doi/abs/10.1002/jez.1835), [Giangrande et al. 2002](https://onlinelibrary.wiley.com/doi/abs/10.1002/jez.1835) |
-| Toxicology | [Jha et al. 1997](https://pubmed.ncbi.nlm.nih.gov/9268043/), [García-Alonso et al. 2011](https://pubmed.ncbi.nlm.nih.gov/21642012/), [André et al. 2017](https://pubmed.ncbi.nlm.nih.gov/28535483/) |
-| Ageing | [Golding and Yuwono 1994](https://www.pnas.org/content/91/25/11777), [Schenk et al. 2016](https://elifesciences.org/articles/17126), [Schenk and Bannister et al. 2019](https://elifesciences.org/articles/41556) |
+| Platynereis acquaculture | [Kuehn et al. 2019](https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0226156), [Fischer (ed.) 2013](https://pfeil-verlag.de/en/publications/the-helgoland-manualof-animal-development/) |
+| Ecology and Distribution | [Veedin Rajan et al. 2021](https://doi.org/10.1038/s41559-020-01356-1), [Wäge et al. 2017](https://doi.org/10.1007/s00227-017-3222-x), [Popa et al. 2013](https://doi.org/10.1002/jez.1835), [Giangrande et al. 2002](https://doi.org/10.1080/11250000209356450) |
+| Toxicology | [Jha et al. 1997](https://doi.org/10.1016/S1383-5718(97)00070-3), [García-Alonso et al. 2011](https://doi.org/10.1016/j.cbpc.2011.05.007), [André et al. 2017](https://doi.org/10.1016/j.chemosphere.2017.05.064) |
+| Ageing | [Golding and Yuwono 1994](https://doi.org/10.1073/pnas.91.25.11777), [Schenk et al. 2016]( https://doi.org/10.7554/eLife.17126), [Schenk and Bannister et al. 2019](https://doi.org/10.7554/eLife.41556) |
 
 | Behavior | References |
 | ----------- | -------------- |
-| Chronobiology | [Zantke et al. 2013](https://www.sciencedirect.com/science/article/pii/S2211124713004725?via%3Dihub), [Arboleda et al. 2019](https://www.frontiersin.org/articles/10.3389/fphys.2019.00900/full), [Poehn and Krishnan et al. 2021](https://doi.org/10.1101/2021.04.16.439809), [Zurl et al. 2021](https://doi.org/10.1101/2021.04.16.440114), [Veedin Rajan et al. 2021](https://www.nature.com/articles/s41559-020-01356-1) |
-| Predation assay | [Bezares-Calderón et al. 2018](https://elifesciences.org/articles/36262) |
-| Feeding assay | [Williams et al. 2015](https://frontiersinzoology.biomedcentral.com/articles/10.1186/s12983-014-0093-6), [Andreatta et al. 2020](https://www.pnas.org/content/117/2/1097.long), [Gambi et al. 2000](https://www.tandfonline.com/doi/abs/10.1080/00785326.2000.10409449), [Kuehn et al. 2019](https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0226156)] |
+| Chronobiology | [Zantke et al. 2013](https://doi.org/10.1016/j.celrep.2013.08.031), [Arboleda et al. 2019](https://doi.org/10.3389/fphys.2019.00900), [Poehn and Krishnan et al. 2021](https://doi.org/10.1101/2021.04.16.439809), [Zurl et al. 2021](https://doi.org/10.1101/2021.04.16.440114), [Veedin Rajan et al. 2021](https://doi.org/10.1038/s41559-020-01356-1) |
+| Predation assay | [Bezares-Calderón et al. 2018](https://doi.org/10.7554/eLife.36262) |
+| Feeding assay | [Williams et al. 2015](https://doi.org/10.1186/s12983-014-0093-6), [Andreatta et al. 2020](https://doi.org/10.1073/pnas.1910262116), [Gambi et al. 2000](https://doi.org/10.1080/00785326.2000.10409449), [Kuehn et al. 2019](https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0226156) |
 | Microfluidics | [Chartier et al. 2018](https://royalsocietypublishing.org/doi/10.1098/rsob.180139), [Ramanathan and Simakov et al. 2015](https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0140553) |
 | Chemical cues |  [Torres et al. 2021](https://advances.sciencemag.org/content/7/11/eabf2704), [Wäge et al. 2018](https://www.sciencedirect.com/science/article/abs/pii/S0272771416305418), [Chartier et al. 2018](https://royalsocietypublishing.org/doi/10.1098/rsob.180139) |
 | Pharmacology (larval/embryonic development) | [Demilly et al. 2013](https://www.nature.com/articles/ncomms2915), [Gazave et al. 2017](https://royalsocietypublishing.org/doi/full/10.1098/rsob.160242), [Handberg-Thorsager and Gutierrez-Mazariegos et al. 2018](https://advances.sciencemag.org/content/4/2/eaao1261), [Handberg-Thorsager et al. 2019](https://link.springer.com/protocol/10.1007%2F978-1-4939-9585-1_14), [Tomer et al. 2010](https://www.cell.com/cell/fulltext/S0092-8674(10)00891-3?_returnURL=https%3A%2F%2Flinkinghub.elsevier.com%2Fretrieve%2Fpii%2FS0092867410008913%3Fshowall%3Dtrue), [Lauri and Brunet et al. 2014](https://science.sciencemag.org/content/345/6202/1365.long), [Denes and Jékely et al. 2007](https://www.cell.com/cell/fulltext/S0092-8674(07)00326-1?_returnURL=https%3A%2F%2Flinkinghub.elsevier.com%2Fretrieve%2Fpii%2FS0092867407003261%3Fshowall%3Dtrue), [Tosches et al. 2014](https://www.cell.com/cell/fulltext/S0092-8674(14)00992-1?_returnURL=https%3A%2F%2Flinkinghub.elsevier.com%2Fretrieve%2Fpii%2FS0092867414009921%3Fshowall%3Dtrue), [Schneider and Bowerman 2007](https://www.sciencedirect.com/science/article/pii/S1534580707001979?via%3Dihub) [Žídek et al. 2018](https://evodevojournal.biomedcentral.com/articles/10.1186/s13227-018-0100-7), [Bakalenko et al. 2017](https://link.springer.com/article/10.1134/S106236041703002X) |
@@ -54,7 +54,7 @@ permalink: /resources/techniques/
 
 | Sequencing and DNA/ RNA editing | References |
 | ----------- | -------------- |
-| PdumBase | [PdumBase](https://pdumbase2020.icob.sinica.edu.tw/platynereis/) |
+| PdumBase | [PdumBase](https://pdumbase.cos.uni-heidelberg.de) |
 | Jékely lab transcriptomes | [https://jekelylab.ex.ac.uk/blast/](https://jekelylab.ex.ac.uk/blast/) |
 | Global and gene-specific DNA methylation quantifications  | [Planques et al. 2020](https://www.biorxiv.org/content/10.1101/2020.11.13.381673v1) |
 | Transcriptomics | [Schenk and Bannnister et al. 2019](https://elifesciences.org/articles/41556), [Conzelmann et al. 2013](https://bmcgenomics.biomedcentral.com/articles/10.1186/1471-2164-14-906), [Wäge et al. 2016](https://www.sciencedirect.com/science/article/abs/pii/S014765131530124X) |
